@@ -1,52 +1,57 @@
-<p align="center">
-  <img src="docs/screenshots/app-icon.png" width="96" alt="ZLM Photo AI icon">
-</p>
+<div align="center">
 
-<h1 align="center">ZLM Photo AI</h1>
+<img src="docs/screenshots/app-icon.png" width="112" alt="ZLM Photo AI icon">
 
-<p align="center">
-  <b>Local AI photo enhancement and editing for Windows, in English and Arabic.</b><br>
-  Restore and upscale photos, or edit them with a text prompt, on your own GPU. No cloud, no subscription, no account.
-</p>
+# ZLM Photo AI
 
-<p align="center">
-  <a href="https://github.com/z3yim/ZLM-Photo-AI/releases/latest"><b>⬇ Download the latest version</b></a> ·
-  <a href="#العربية">العربية</a>
-</p>
+**Local AI photo enhancement and editing for Windows, in English and Arabic.**<br>
+Restore and upscale photos, or edit them with a text prompt, on your own GPU. No cloud, no subscription, no account.
 
-![ZLM Photo AI 0.5.2, Aurora: AI Edit](docs/screenshots/aurora-edit-en.png)
+<p dir="rtl" lang="ar"><b>تحسين الصور وتعديلها بالذكاء الاصطناعي على جهازك، بالعربية والإنجليزية، دون سحابة ولا اشتراك ولا حساب.</b></p>
 
-## New in 0.5.2: Aurora
-A new visual identity for the whole app: a slow aurora light behind translucent glass panels, in **dark and light**, in **English and Arabic** (right-to-left).
-- The **AI Enhance / AI Edit** switch sits in the centre of the top bar, with a glow that slides to the selected section.
-- Engine card with a status orb, a rounded photo canvas with a teal split line, zoom controls in one floating pill, and Output scale as four buttons (1×, 2×, 4×, 8×).
-- Every window has the new look: Settings, AI Engine Manager, Storage & Cleanup, About, System report, the update dialog, menus and dropdowns.
-- **No feature was added or removed.** All engines, settings and the prompt library work as in 0.5.1, and processing quality is unchanged.
-- **Light on your GPU:** the effects are drawn by the app on the CPU and never use the GPU. The aurora moves at most 6 times a second, never redraws the photo, and stops completely while any task runs, while the window is minimised or in the background, on battery, and when Windows animations are off.
+[![Version](https://img.shields.io/github/v/release/z3yim/ZLM-Photo-AI?style=flat-square&label=version&color=0E7C86)](https://github.com/z3yim/ZLM-Photo-AI/releases/latest)
+[![License](https://img.shields.io/badge/license-Freeware-555555?style=flat-square)](https://github.com/z3yim/ZLM-Photo-AI/releases/latest/download/LICENSE.txt)
+[![Windows](https://img.shields.io/badge/Windows-10_%7C_11_x64-0078D4?style=flat-square&logo=windows&logoColor=white)](#requirements)
+[![Updates](https://img.shields.io/badge/updates-signed_%2B_SHA--256-2EA44F?style=flat-square)](#security)
 
-## Features
-- **AI Enhance:** restore and upscale photos.
-  - Engines: VOSR 2.0, Real-ESRGAN, Real-ESRGAN Vulkan, SwinIR Large and Standard CPU.
-  - Adjustable sharpness, noise reduction, colour and AI blend, with a hair / detail area selection.
-- **AI Edit (new in 0.5.1):**
-  - Describe a change in **Arabic or English** and get **1–5 results** from **FLUX.2 [klein] 4B**, running locally on an NVIDIA GPU.
-  - Apply a result as the next step of your photo, then undo or reset at any time. The original is never changed.
-- **100 ready-made prompts** in 10 categories: backgrounds, lighting, clothes, photo cleanup, colours, realism, face & hair, cinematic, song / YouTube covers and professional photography.
-  - Search, favourites, recently used, and your own saved prompts.
-- **Precise control:**
-  - paint an edit area (only that part changes) or a protected area (pixels kept exactly);
-  - seed;
-  - up to 3 reference photos.
-- **AI Engine Manager:** detects your GPU, then downloads, tests, verifies, repairs and removes engines. An engine is marked ready only after a real test on your PC.
-- **Storage & Cleanup:** removes only the app's own temporary files.
-  - Manual items are grouped, with select all / deselect all and a separate confirmation for high-impact items.
-- **Private by design:**
-  - all processing is local, and photos and prompts are never uploaded;
-  - no telemetry;
-  - the network is used only for update checks and the downloads you confirm.
-- **Safe updates:** in-app updates from this repository, verified with SHA-256. Settings, engines and models are kept.
+[![Download for Windows](https://img.shields.io/badge/%E2%AC%87_Download_for_Windows-latest-0A5C63?style=for-the-badge&logo=windows&logoColor=white&labelColor=0E7C86)](https://github.com/z3yim/ZLM-Photo-AI/releases/latest/download/ZLM_Photo_AI_Full_Setup.exe)
 
-## Screenshots
+[English](#english) · [العربية](#arabic) · [Security](#security)
+
+</div>
+
+![ZLM Photo AI, Aurora design: AI Edit](docs/screenshots/aurora-edit-en.png)
+
+---
+
+<a id="english"></a>
+
+## English
+
+### Overview
+ZLM Photo AI restores, upscales and edits photos with AI models that run on your own PC. All processing is local:
+photos and prompts are never uploaded.
+
+> [!IMPORTANT]
+> **0.5.3 is a security update, recommended for all users.** Updates are now installed only if they carry the
+> ZLM Software publisher signature. Interface, tools, engines, models and settings are unchanged.
+
+### Features
+
+| Feature | What it does |
+|---|---|
+| **AI Enhance** | Restore and upscale photos with VOSR 2.0, Real-ESRGAN, Real-ESRGAN Vulkan, SwinIR Large or Standard CPU. Adjustable sharpness, noise reduction, colour and AI blend, with a hair / detail area selection. |
+| **AI Edit** | Describe a change in **Arabic or English** and get **1–5 results** from **FLUX.2 [klein] 4B**, locally on an NVIDIA GPU. Apply a result as the next step, then undo or reset at any time; the original is never changed. |
+| **100 ready-made prompts** | 10 categories: backgrounds, lighting, clothes, photo cleanup, colours, realism, face & hair, cinematic, song / YouTube covers and professional photography. Search, favourites, recently used and your own prompts. |
+| **Precise control** | Paint an edit area (only that part changes) or a protected area (pixels kept exactly); seed; up to 3 reference photos. |
+| **AI Engine Manager** | Detects your GPU, then downloads, tests, verifies, repairs and removes engines. An engine is marked ready only after a real test on your PC. |
+| **Storage & Cleanup** | Removes only the app's own temporary files. Manual items are grouped, with select all / deselect all and a separate confirmation for high-impact items. |
+| **Aurora design** (0.5.2) | Aurora light behind glass panels, dark and light, English and Arabic (right-to-left), in every window. The effects are drawn on the CPU, move at most 6 times a second and stop while a task runs, when minimised, on battery and when Windows animations are off. |
+| **Private by design** | All processing is local, no telemetry; the network is used only for update checks and the downloads you confirm. |
+| **Safe updates** | Signed in-app updates verified with SHA-256; settings, engines and models are kept, and "Restore previous version" is available. |
+
+### Screenshots
+
 | AI Enhance | AI Edit (Arabic interface) |
 |---|---|
 | ![AI Enhance](docs/screenshots/aurora-enhance-en.png) | ![AI Edit in Arabic](docs/screenshots/aurora-edit-ar.png) |
@@ -55,15 +60,25 @@ A new visual identity for the whole app: a slow aurora light behind translucent 
 | **Settings** | **AI Engine Manager** |
 | ![Settings](docs/screenshots/aurora-settings-en.png) | ![AI Engine Manager](docs/screenshots/aurora-engine-manager-en.png) |
 
-The AI Edit result shown is a real FLUX.2 [klein] 4B output from the 0.5.1 GPU tests (new background, same person).
+<sub>The AI Edit result shown is a real FLUX.2 [klein] 4B output from the 0.5.1 GPU tests (new background, same person).</sub>
 
-## Known limits
-- The window keeps the native Windows title bar, coloured to match, so Snap, resizing and accessibility work as before.
-- The interface uses the Windows fonts Segoe UI Variable / Segoe UI (Segoe UI on Windows 10).
-- AI Edit needs an NVIDIA GPU with CUDA; GTX 10-series, AMD and Intel GPUs are not supported for AI Edit.
-- The installers are not code-signed yet.
+### ⬇️ Install (new users)
+1. Download **ZLM_Photo_AI_Full_Setup.exe** with the button above.
+2. Run it. It installs for the current user, without administrator rights.
+3. The installers are not code-signed yet, so Windows SmartScreen may show a warning. Check the SHA-256
+   (see [Security](#security)) rather than disabling your protection.
 
-## Requirements
+> [!NOTE]
+> `ZLM_Photo_AI_Setup.exe` is the update installer used by the app for existing installations. New users need the Full setup.
+
+### 🔄 Update (existing users)
+- In the app: **Updates › Download & install**. Settings, AI runtimes and models are kept; no reinstall is needed.
+- **Restore previous version** in the app can return to the official 0.5.1 or 0.5.2 installer.
+
+<a id="requirements"></a>
+
+### 📋 Requirements
+
 | | |
 |---|---|
 | **System** | Windows 10 (1809) or Windows 11, 64-bit, 1 GB free for the app |
@@ -72,95 +87,113 @@ The AI Edit result shown is a real FLUX.2 [klein] 4B output from the 0.5.1 GPU t
 
 AI Edit is not supported on GTX 10-series, AMD or Intel GPUs. Other hardware has not been tested yet; see the release notes.
 
-## Install
-1. Download `ZLM_Photo_AI_Full_Setup.exe` from the [latest release](https://github.com/z3yim/ZLM-Photo-AI/releases/latest).
-2. Optional: check its SHA-256 against `SHA256SUMS.txt`:
-   ```powershell
-   Get-FileHash .\ZLM_Photo_AI_Full_Setup.exe -Algorithm SHA256
-   ```
-3. Run it. It installs for the current user, without administrator rights.
-4. Existing users can update from the app: **Updates → Download & install**.
+### Known limits
+- The window keeps the native Windows title bar, coloured to match, so Snap, resizing and accessibility work as before.
+- The interface uses the Windows fonts Segoe UI Variable / Segoe UI (Segoe UI on Windows 10).
+- AI Edit needs an NVIDIA GPU with CUDA; GTX 10-series, AMD and Intel GPUs are not supported for AI Edit.
+- The installers are not code-signed yet.
 
-The installers are not code-signed yet, so Windows SmartScreen may show a warning. Please check the SHA-256 rather than disabling your protection.
+### Releases
+Every version, its installers, checksums and notes are on the [Releases page](https://github.com/z3yim/ZLM-Photo-AI/releases).
+This repository hosts the official releases and the update channel used by the app.
 
-## Releases
-Every version, its installers, checksums and notes are on the [Releases page](https://github.com/z3yim/ZLM-Photo-AI/releases). This repository hosts the official releases and the update channel used by the app.
+<a id="license"></a>
 
-## Licenses
+### ⚖️ License and credits
+- **ZLM Photo AI:** © 2026 ZLM Software. Free to use; the installers may be redistributed only unmodified and complete.
+  Full terms: `LICENSE.txt` in every release.
 - FLUX.2 [klein] 4B and the local safety model are licensed Apache-2.0.
 - Third-party notices and source information come with every release: `THIRD_PARTY_NOTICES.txt` and `SOURCE_DISTRIBUTION.txt`.
 
 ---
 
-<div dir="rtl">
+<div dir="rtl" lang="ar">
 
-<h2 id="العربية">العربية</h2>
+<a id="arabic"></a>
 
-**ZLM Photo AI**: تحسين الصور وتعديلها بالذكاء الاصطناعي على جهازك، بالعربية والإنجليزية.
-- رمّم الصور وكبّرها، أو عدّلها بوصف نصي، على كرت الشاشة لديك.
-- دون سحابة، ودون اشتراك، ودون حساب.
+## العربية
 
-**[⬇ تنزيل أحدث إصدار](https://github.com/z3yim/ZLM-Photo-AI/releases/latest)**
+### نظرة عامة
+يرمّم ZLM Photo AI الصور ويكبّرها ويعدّلها بنماذج ذكاء اصطناعي تعمل على جهازك. كل المعالجة محلية، ولا تُرفع أي صورة أو وصف.
 
-![ZLM Photo AI 0.5.2 بتصميم Aurora: التعديل بالذكاء الاصطناعي](docs/screenshots/aurora-edit-ar.png)
+> [!IMPORTANT]
+> **الإصدار 0.5.3 تحديث أمني يُنصح به لجميع المستخدمين.** أصبحت التحديثات لا تُثبَّت إلا إذا حملت توقيع ناشر ZLM Software. ولا تتغير الواجهة ولا الأدوات ولا المحركات ولا النماذج ولا الإعدادات.
 
-### جديد في 0.5.2: تصميم Aurora
-هوية بصرية جديدة للبرنامج كله: ضوء شفق هادئ خلف ألواح زجاجية شفافة، **بالوضعين الداكن والفاتح**، و**بالعربية والإنجليزية**.
-- مفتاح **تحسين الصور / التعديل بالذكاء الاصطناعي** في منتصف الشريط العلوي، مع توهج ينتقل إلى القسم المختار.
-- بطاقة المحرك مع مؤشر حالة، ومساحة صورة بزوايا دائرية وخط مقارنة فيروزي، وأدوات التكبير في شريط عائم واحد، وحجم الإخراج كأربعة أزرار (1× و2× و4× و8×).
-- كل النوافذ بالتصميم الجديد: الإعدادات، ومدير المحركات، والتخزين والتنظيف، وحول البرنامج، وتقرير النظام، ونافذة التحديث، والقوائم.
-- **لم تُضف أي ميزة ولم تُحذف.** كل المحركات والإعدادات ومكتبة الأوامر تعمل كما في 0.5.1، وجودة المعالجة لم تتغير.
-- **خفيف على كرت الشاشة:** المؤثرات يرسمها البرنامج على المعالج ولا تستخدم كرت الشاشة. يتحرك الشفق 6 مرات في الثانية كحد أقصى، ولا يعيد رسم الصورة، ويتوقف تماماً أثناء أي مهمة، وعند تصغير النافذة أو انتقالها للخلفية، وعلى البطارية، وعند إيقاف حركات Windows.
+![ZLM Photo AI بتصميم Aurora: التعديل بالذكاء الاصطناعي](docs/screenshots/aurora-edit-ar.png)
+
+### المميزات
+
+| الميزة | ما تقدمه |
+|---|---|
+| **تحسين الصور** | ترميم الصور وتكبيرها بمحركات VOSR 2.0 وReal-ESRGAN وReal-ESRGAN Vulkan وSwinIR Large، أو بالمعالج فقط. مع الحدة وتقليل الضوضاء والألوان، وتحديد منطقة الشعر والتفاصيل. |
+| **التعديل بالذكاء الاصطناعي** | اكتب التعديل **بالعربية أو الإنجليزية** واحصل على **1 إلى 5 نتائج** من محرك **FLUX.2 [klein] 4B**، محليًا على كرت NVIDIA. طبّق النتيجة كخطوة جديدة وتراجع متى شئت، والأصل لا يتغير. |
+| **100 أمر جاهز** | عشر فئات: الخلفيات والإضاءة والملابس وتنظيف الصور والألوان والواقعية والوجه والشعر والأجواء السينمائية وأغلفة الأغاني ويوتيوب والتصوير الاحترافي. مع البحث والمفضلة والأحدث وأوامرك الخاصة. |
+| **تحكم دقيق** | تلوين منطقة التعديل أو منطقة محمية، والبذرة، وحتى 3 صور مرجعية. |
+| **مدير محركات الذكاء** | يكتشف كرتك، وينزّل المحركات ويختبرها ويصلحها. لا يُعلَّم أي محرك "جاهز" إلا بعد اختبار فعلي على جهازك. |
+| **التخزين والتنظيف** | يحذف فقط ملفات البرنامج المؤقتة. العناصر اليدوية مجمّعة مع "تحديد الكل" و"إلغاء تحديد الكل"، وتأكيد مستقل للعناصر عالية الأثر. |
+| **تصميم Aurora** (0.5.2) | ضوء شفق خلف ألواح زجاجية، بالوضعين الداكن والفاتح وباللغتين، في كل النوافذ. المؤثرات تُرسم على المعالج، وتتحرك 6 مرات في الثانية كحد أقصى، وتتوقف أثناء المهام وعند التصغير وعلى البطارية وعند إيقاف حركات Windows. |
+| **خصوصيتك محفوظة** | كل المعالجة على جهازك ولا قياس استخدام، والإنترنت فقط للتحقق من التحديثات وللتنزيلات التي توافق عليها. |
+| **تحديثات آمنة** | تحديثات موقّعة من داخل البرنامج يُتحقق منها ببصمة SHA-256، وتبقى الإعدادات والمحركات والنماذج، مع ميزة "استعادة الإصدار السابق". |
 
 | تحسين الصور | التخزين والتنظيف |
 |---|---|
 | ![تحسين الصور](docs/screenshots/aurora-enhance-ar.png) | ![التخزين والتنظيف](docs/screenshots/aurora-cleanup-ar.png) |
 
-نتيجة التعديل الظاهرة ناتج فعلي من FLUX.2 [klein] 4B من اختبارات الإصدار 0.5.1 على كرت الشاشة.
+<sub>نتيجة التعديل الظاهرة ناتج فعلي من FLUX.2 [klein] 4B من اختبارات الإصدار 0.5.1 على كرت الشاشة.</sub>
 
-### المزايا
-- **تحسين الصور:** ترميم الصور وتكبيرها.
-  - المحركات: VOSR 2.0، وReal-ESRGAN، وReal-ESRGAN Vulkan، وSwinIR Large، والمعالج فقط.
-  - مع الحدة، وتقليل الضوضاء، والألوان، وتحديد منطقة الشعر والتفاصيل.
-- **التعديل بالذكاء الاصطناعي (جديد في 0.5.1):**
-  - اكتب التعديل **بالعربية أو الإنجليزية** واحصل على **1 إلى 5 نتائج** من محرك **FLUX.2 [klein] 4B**، محلياً على كرت NVIDIA.
-  - طبّق النتيجة كخطوة جديدة، وتراجع متى شئت. الأصل لا يتغير.
-- **100 أمر جاهز** في 10 فئات:
-  - الخلفيات، والإضاءة، والملابس، وتنظيف الصور، والألوان؛
-  - والواقعية، والوجه والشعر، والأجواء السينمائية، وأغلفة الأغاني ويوتيوب، والتصوير الاحترافي.
-  - مع البحث، والمفضلة، والأحدث، وأوامرك الخاصة.
-- **تحكم دقيق:**
-  - تلوين منطقة التعديل أو منطقة محمية؛
-  - البذرة؛
-  - حتى 3 صور مرجعية.
-- **مدير محركات الذكاء:** يكتشف كرتك، وينزّل المحركات ويختبرها ويصلحها. لا تُعلَّم أي محرك "جاهز" إلا بعد اختبار فعلي.
-- **التخزين والتنظيف:** يحذف فقط ملفات البرنامج المؤقتة.
-  - العناصر اليدوية مجمّعة، مع "تحديد الكل" و"إلغاء تحديد الكل".
-  - تأكيد مستقل للعناصر عالية الأثر.
-- **خصوصيتك محفوظة:**
-  - كل المعالجة على جهازك، ولا تُرفع أي صورة أو وصف.
-  - لا قياس استخدام.
-- **تحديثات آمنة** من داخل البرنامج، يُتحقق منها بـ SHA-256. تبقى إعداداتك ومحركاتك ونماذجك.
+### ⬇️ التثبيت للمستخدم الجديد
+1. نزّل الملف **ZLM_Photo_AI_Full_Setup.exe** من زر التنزيل أعلاه.
+2. شغّله. يُثبَّت للمستخدم الحالي دون صلاحيات المسؤول.
+3. المثبتات غير موقّعة رقميًا حتى الآن، فقد يظهر تحذير SmartScreen. تحقق من البصمة في [قسم الأمان](#security) بدل تعطيل الحماية.
 
-### المتطلبات
-- **النظام:** Windows 10 (1809) أو Windows 11، ‏64-bit.
-- **تحسين الصور:** كرت NVIDIA أو AMD أو Intel، أو المعالج فقط.
-- **التعديل بالذكاء الاصطناعي:**
-  - كرت NVIDIA مع CUDA (المختبَر: RTX 4070 Ti ‏12 GB).
-  - نحو 16.3 GB مساحة للنماذج، تُنزَّل مرة واحدة ثم يعمل دون إنترنت.
-  - ذاكرة RAM كافية: الذروة نحو 17 GB في الاختبار.
-- **غير مدعوم للتعديل:** GTX 10 وAMD وIntel.
+> [!NOTE]
+> الملف `ZLM_Photo_AI_Setup.exe` مثبت تحديث يستخدمه البرنامج للتثبيتات الموجودة. المستخدم الجديد يحتاج المثبت الكامل.
 
-### التثبيت
-1. نزّل `ZLM_Photo_AI_Full_Setup.exe` من [أحدث إصدار](https://github.com/z3yim/ZLM-Photo-AI/releases/latest)، وتحقق اختيارياً من بصمته في `SHA256SUMS.txt`.
-2. شغّله. يثبّت للمستخدم الحالي دون صلاحيات المسؤول.
-3. المستخدم الحالي يحدّث من داخل البرنامج: **التحديثات ← تنزيل وتثبيت**.
+### 🔄 التحديث للمستخدم الحالي
+- من داخل البرنامج: **التحديثات ‹ تنزيل وتثبيت**. تبقى الإعدادات ومحركات الذكاء والنماذج، ولا حاجة لإعادة التثبيت.
+- ميزة **استعادة الإصدار السابق** في البرنامج تعيدك إلى المثبت الرسمي 0.5.1 أو 0.5.2.
 
-المثبتات غير موقّعة رقمياً حالياً، فقد يظهر تحذير SmartScreen. تحقق من البصمة بدل تعطيل الحماية.
+### 📋 المتطلبات
+
+| | |
+|---|---|
+| **النظام** | ويندوز 10 (1809) أو ويندوز 11 بنظام 64 بت، ومساحة 1 غيغابايت للبرنامج |
+| **تحسين الصور** | كرت NVIDIA أو AMD أو Intel، أو المعالج فقط |
+| **التعديل بالذكاء الاصطناعي** | كرت NVIDIA مع CUDA (المختبَر: RTX 4070 Ti بذاكرة 12 غيغابايت).<br>نحو 16.3 غيغابايت للنماذج، تُنزَّل مرة واحدة ثم يعمل دون إنترنت.<br>ذاكرة كافية: الذروة نحو 17 غيغابايت في الاختبار. |
+
+التعديل بالذكاء الاصطناعي غير مدعوم على كروت GTX 10 وAMD وIntel.
 
 ### قيود معروفة
 - يبقى شريط عنوان Windows الأصلي بألوان متناسقة، فيعمل Snap وتغيير الحجم وأدوات الوصول كما كانت.
-- الواجهة تستخدم خطوط Windows ‏(Segoe UI Variable / Segoe UI)، وعلى Windows 10 خط Segoe UI.
+- الواجهة تستخدم خطوط Windows ‏(Segoe UI Variable / Segoe UI)، وعلى ويندوز 10 خط Segoe UI.
 - التعديل بالذكاء الاصطناعي يحتاج كرت NVIDIA مع CUDA.
+- المثبتات غير موقّعة رقميًا حتى الآن.
+
+### ⚖️ الترخيص والحقوق
+- **ZLM Photo AI:** جميع الحقوق محفوظة لـ ZLM Software ‏© 2026. الاستخدام مجاني، ولا يجوز إعادة توزيع المثبتات إلا كاملة ودون تعديل. النص الكامل في ملف `LICENSE.txt` المرفق بكل إصدار.
+- محرك FLUX.2 [klein] 4B ونموذج الأمان المحلي مرخّصان بـ Apache-2.0.
+- إشعارات الطرف الثالث ومعلومات المصدر مرفقة بكل إصدار: `THIRD_PARTY_NOTICES.txt` و`SOURCE_DISTRIBUTION.txt`.
+
+</div>
+
+---
+
+<a id="security"></a>
+
+## 🛡️ Security and verification
+
+- **Signed updates:** `ZLM_Photo_AI_Setup.exe` and `ZLM_Photo_AI_Full_Setup.exe` each have a `.zlmsig` publisher
+  signature (ECDSA P-256, key `zlm-update-2026-01`). The app installs an update only if the signature and the SHA-256 match.
+- **Check a download yourself:** compare the result with `SHA256SUMS.txt` in the release.
+  ```powershell
+  Get-FileHash .\ZLM_Photo_AI_Full_Setup.exe -Algorithm SHA256
+  ```
+- **Report a vulnerability privately:** see the [security policy](https://github.com/z3yim/.github/blob/main/SECURITY.md).
+
+<div dir="rtl" lang="ar">
+
+- **تحديثات موقّعة:** لكل من المثبتين توقيع ناشر `.zlmsig`، ولا يثبّت البرنامج أي تحديث إلا إذا طابق التوقيع وبصمة SHA-256.
+- **للتحقق بنفسك:** شغّل الأمر أعلاه في PowerShell، وطابق النتيجة مع ملف `SHA256SUMS.txt` في الإصدار.
+- **للإبلاغ عن ثغرة بشكل خاص:** راجع [سياسة الأمان](https://github.com/z3yim/.github/blob/main/SECURITY.md).
 
 </div>
