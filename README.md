@@ -107,17 +107,21 @@ This repository hosts the official releases and the update channel used by the a
 
 ---
 
-<div dir="rtl" lang="ar">
-
 <a id="arabic"></a>
 
 ## العربية
 
+<div dir="rtl" lang="ar">
+
 ### نظرة عامة
 يرمّم ZLM Photo AI الصور ويكبّرها ويعدّلها بنماذج ذكاء اصطناعي تعمل على جهازك. كل المعالجة محلية، ولا تُرفع أي صورة أو وصف.
 
+</div>
+
 > [!IMPORTANT]
 > **الإصدار 0.5.3 تحديث أمني يُنصح به لجميع المستخدمين.** أصبحت التحديثات لا تُثبَّت إلا إذا حملت توقيع ناشر ZLM Software. ولا تتغير الواجهة ولا الأدوات ولا المحركات ولا النماذج ولا الإعدادات.
+
+<div dir="rtl" lang="ar">
 
 ![ZLM Photo AI بتصميم Aurora: التعديل بالذكاء الاصطناعي](docs/screenshots/aurora-edit-ar.png)
 
@@ -146,8 +150,12 @@ This repository hosts the official releases and the update channel used by the a
 2. شغّله. يُثبَّت للمستخدم الحالي دون صلاحيات المسؤول.
 3. المثبتات غير موقّعة رقميًا حتى الآن، فقد يظهر تحذير SmartScreen. تحقق من البصمة في [قسم الأمان](#security) بدل تعطيل الحماية.
 
+</div>
+
 > [!NOTE]
 > الملف `ZLM_Photo_AI_Setup.exe` مثبت تحديث يستخدمه البرنامج للتثبيتات الموجودة. المستخدم الجديد يحتاج المثبت الكامل.
+
+<div dir="rtl" lang="ar">
 
 ### 🔄 التحديث للمستخدم الحالي
 - من داخل البرنامج: **التحديثات ‹ تنزيل وتثبيت**. تبقى الإعدادات ومحركات الذكاء والنماذج، ولا حاجة لإعادة التثبيت.
@@ -170,7 +178,7 @@ This repository hosts the official releases and the update channel used by the a
 - المثبتات غير موقّعة رقميًا حتى الآن.
 
 ### ⚖️ الترخيص والحقوق
-- **ZLM Photo AI:** جميع الحقوق محفوظة لـ ZLM Software ‏© 2026. الاستخدام مجاني، ولا يجوز إعادة توزيع المثبتات إلا كاملة ودون تعديل. النص الكامل في ملف `LICENSE.txt` المرفق بكل إصدار.
+- **برنامج ZLM Photo AI:** جميع الحقوق محفوظة لـ ZLM Software ‏© 2026. الاستخدام مجاني، ولا يجوز إعادة توزيع المثبتات إلا كاملة ودون تعديل. النص الكامل في ملف `LICENSE.txt` المرفق بكل إصدار.
 - محرك FLUX.2 [klein] 4B ونموذج الأمان المحلي مرخّصان بـ Apache-2.0.
 - إشعارات الطرف الثالث ومعلومات المصدر مرفقة بكل إصدار: `THIRD_PARTY_NOTICES.txt` و`SOURCE_DISTRIBUTION.txt`.
 
