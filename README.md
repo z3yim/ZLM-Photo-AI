@@ -4,23 +4,23 @@
 
 # ZLM Photo AI
 
-**Local AI photo enhancement and editing for Windows, in English and Arabic.**<br>
-Restore and upscale photos, or edit them with a text prompt, on your own GPU. No cloud, no subscription, no account.
+**Local AI photo restoration, enlarging and editing for Windows, in English and Arabic.**<br>
+Free. Your photos are processed on your own PC: no cloud, no subscription, no account.
 
-<p dir="rtl" lang="ar"><b>تحسين الصور وتعديلها بالذكاء الاصطناعي على جهازك، بالعربية والإنجليزية، دون سحابة ولا اشتراك ولا حساب.</b></p>
+<p dir="rtl" lang="ar"><b>ترميم الصور وتكبيرها وتعديلها بالذكاء الاصطناعي على جهازك، بالعربية والإنجليزية. مجاني، دون سحابة ولا اشتراك ولا حساب.</b></p>
 
 [![Version](https://img.shields.io/github/v/release/z3yim/ZLM-Photo-AI?style=flat-square&label=version&color=0E7C86)](https://github.com/z3yim/ZLM-Photo-AI/releases/latest)
 [![License](https://img.shields.io/badge/license-Freeware-555555?style=flat-square)](https://github.com/z3yim/ZLM-Photo-AI/releases/latest/download/LICENSE.txt)
 [![Windows](https://img.shields.io/badge/Windows-10_%7C_11_x64-0078D4?style=flat-square&logo=windows&logoColor=white)](#requirements)
 [![Updates](https://img.shields.io/badge/updates-signed_%2B_SHA--256-2EA44F?style=flat-square)](#security)
 
-[![Download for Windows](https://img.shields.io/badge/%E2%AC%87_Download_for_Windows-latest-0A5C63?style=for-the-badge&logo=windows&logoColor=white&labelColor=0E7C86)](https://github.com/z3yim/ZLM-Photo-AI/releases/latest/download/ZLM_Photo_AI_Full_Setup.exe)
+[![Download for Windows](https://img.shields.io/badge/%E2%AC%87_Download_for_Windows-0.6.2-0E7C86?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/z3yim/ZLM-Photo-AI/releases/latest/download/ZLM_Photo_AI_Full_Setup.exe)
 
 [English](#english) · [العربية](#arabic) · [Security](#security)
 
 </div>
 
-![ZLM Photo AI, Aurora design: AI Edit](docs/screenshots/aurora-edit-en.png)
+![ZLM Photo AI 0.6.2 Horizon: a photo edited from a description, with three results to choose from](docs/screenshots/horizon-ai-edit-en.webp)
 
 ---
 
@@ -29,51 +29,56 @@ Restore and upscale photos, or edit them with a text prompt, on your own GPU. No
 ## English
 
 ### Overview
-ZLM Photo AI restores, upscales and edits photos with AI models that run on your own PC. All processing is local:
-photos and prompts are never uploaded.
-
-> [!IMPORTANT]
-> **0.5.3 is a security update, recommended for all users.** Updates are now installed only if they carry the
-> ZLM Software publisher signature. Interface, tools, engines, models and settings are unchanged.
+ZLM Photo AI 0.6.2 **Horizon** puts the photo in the middle and six jobs in one bar below it: **Restore, Enlarge, Clean,
+Steady, Cut out** and **Edit**. The AI engines run on your own PC. Photos and descriptions are never uploaded.
 
 ### Features
 
 | Feature | What it does |
 |---|---|
-| **AI Enhance** | Restore and upscale photos with VOSR 2.0, Real-ESRGAN, Real-ESRGAN Vulkan, SwinIR Large or Standard CPU. Adjustable sharpness, noise reduction, colour and AI blend, with a hair / detail area selection. |
-| **AI Edit** | Describe a change in **Arabic or English** and get **1–5 results** from **FLUX.2 [klein] 4B**, locally on an NVIDIA GPU. Apply a result as the next step, then undo or reset at any time; the original is never changed. |
-| **100 ready-made prompts** | 10 categories: backgrounds, lighting, clothes, photo cleanup, colours, realism, face & hair, cinematic, song / YouTube covers and professional photography. Search, favourites, recently used and your own prompts. |
-| **Precise control** | Paint an edit area (only that part changes) or a protected area (pixels kept exactly); seed; up to 3 reference photos. |
-| **AI Engine Manager** | Detects your GPU, then downloads, tests, verifies, repairs and removes engines. An engine is marked ready only after a real test on your PC. |
-| **Storage & Cleanup** | Removes only the app's own temporary files. Manual items are grouped, with select all / deselect all and a separate confirmation for high-impact items. |
-| **Aurora design** (0.5.2) | Aurora light behind glass panels, dark and light, English and Arabic (right-to-left), in every window. The effects are drawn on the CPU, move at most 6 times a second and stop while a task runs, when minimised, on battery and when Windows animations are off. |
-| **Private by design** | All processing is local, no telemetry; the network is used only for update checks and the downloads you confirm. |
-| **Safe updates** | Signed in-app updates verified with SHA-256; settings, engines and models are kept, and "Restore previous version" is available. |
+| **Restore and enlarge** | VOSR 2.0, Real-ESRGAN, Real-ESRGAN Vulkan, SwinIR Large, or the standard method without AI. 1×, 2×, 4× or 8×, with strength, sharpness, noise and colour controls. |
+| **Clean and steady** | FBCNN for JPEG compression damage, SCUNet for noise, NAFNet for motion blur. The photo keeps its size. |
+| **Edit by description** | Write the change in **English or Arabic** and get **1 to 5 results** from FLUX.2 [klein] 4B on your NVIDIA card. Remove an object, change only one part, add up to 3 reference photos, or start from 100 ready descriptions. |
+| **Cut out** | BiRefNet removes the background. BiRefNet Matting with ViTMatte keeps fine hair, fur and see-through edges. |
+| **Smart selection** | Click an object and SAM 2.1 selects it. Also brush, rectangle, and an area that must not change. |
+| **Protection** | Face protection, colour lock, and a try on a small part before the whole photo. |
+| **Photo analysis** | Looks at the photo on your PC, suggests an engine and says why. It changes nothing by itself. |
+| **Many photos** | One job for a whole set, with pause, cancel, retry of the failed ones and a report. |
+| **History** | Undo, redo and return to any step. The original is never changed, and an unsaved result is never dropped without asking. |
+| **Export** | PNG, JPG, WebP, TIFF, AVIF, BMP and HEIC. The colour profile is kept, and the place where the photo was taken is removed unless you ask to keep it. |
+| **Engine manager** | Every engine is optional. Install, import, test, repair or remove it, and see its size and licence before any download. |
 
 ### Screenshots
 
-| AI Enhance | AI Edit (Arabic interface) |
+| Start screen | Restore and enlarge |
 |---|---|
-| ![AI Enhance](docs/screenshots/aurora-enhance-en.png) | ![AI Edit in Arabic](docs/screenshots/aurora-edit-ar.png) |
-| **Light theme** | **AI Enhance (Arabic interface)** |
-| ![Light theme](docs/screenshots/aurora-edit-en-light.png) | ![AI Enhance in Arabic](docs/screenshots/aurora-enhance-ar.png) |
-| **Settings** | **AI Engine Manager** |
-| ![Settings](docs/screenshots/aurora-settings-en.png) | ![AI Engine Manager](docs/screenshots/aurora-engine-manager-en.png) |
+| ![Start screen with six jobs](docs/screenshots/horizon-home-en.webp) | ![A blurred photo before and after VOSR 2.0](docs/screenshots/horizon-enhance-en.webp) |
+| Six jobs, or drop a photo anywhere | Before and after, one line to drag |
+| **Cut out, with fine hair** | **Smart selection** |
+| ![Background removed around long curly hair](docs/screenshots/horizon-cutout-en.webp) | ![A cat selected with one click](docs/screenshots/horizon-select-en.webp) |
+| BiRefNet Matting keeps fine hair | One click selects the whole cat |
+| **Compare side by side** | **Many photos** |
+| ![Original and result next to each other](docs/screenshots/horizon-compare-en.webp) | ![Eight photos ready for one job](docs/screenshots/horizon-batch-en.webp) |
+| Original and result next to each other | One job for all, or own settings for one photo |
+| **Engine manager** | **Export** |
+| ![List of engines with size and state](docs/screenshots/horizon-engines-en.webp) | ![Export panel with format, size and privacy options](docs/screenshots/horizon-export-en.webp) |
+| Size and state of every engine | Format, size, quality, photo information |
 
-<sub>The AI Edit result shown is a real FLUX.2 [klein] 4B output from the 0.5.1 GPU tests (new background, same person).</sub>
+<sub>Taken from version 0.6.2. The photos were generated for testing and show no real person. Every result shown was made by the engines named above, on an NVIDIA RTX 4070 Ti. Results differ from photo to photo.</sub>
 
 ### ⬇️ Install (new users)
-1. Download **ZLM_Photo_AI_Full_Setup.exe** with the button above.
+1. Download [**ZLM_Photo_AI_Full_Setup.exe**](https://github.com/z3yim/ZLM-Photo-AI/releases/latest/download/ZLM_Photo_AI_Full_Setup.exe).
 2. Run it. It installs for the current user, without administrator rights.
-3. The installers are not code-signed yet, so Windows SmartScreen may show a warning. Check the SHA-256
-   (see [Security](#security)) rather than disabling your protection.
+3. On first start the app looks at your graphics card and offers the engines that suit it. You decide what to download.
 
 > [!NOTE]
-> `ZLM_Photo_AI_Setup.exe` is the update installer used by the app for existing installations. New users need the Full setup.
+> The installers have no Windows code-signing certificate, so SmartScreen may show a warning. Check the SHA-256
+> (see [Security](#security)) rather than turning your protection off.
 
 ### 🔄 Update (existing users)
-- In the app: **Updates › Download & install**. Settings, AI runtimes and models are kept; no reinstall is needed.
-- **Restore previous version** in the app can return to the official 0.5.1 or 0.5.2 installer.
+- In the app: **Updates › Download & install**. Settings, engines and models are kept.
+- Or run the Full setup over the version you have. An update that does not finish puts that version back.
+- [ZLM_Photo_AI_Setup.exe](https://github.com/z3yim/ZLM-Photo-AI/releases/latest/download/ZLM_Photo_AI_Setup.exe) is the update file the app uses. It needs an installed app.
 
 <a id="requirements"></a>
 
@@ -81,29 +86,36 @@ photos and prompts are never uploaded.
 
 | | |
 |---|---|
-| **System** | Windows 10 (1809) or Windows 11, 64-bit, 1 GB free for the app |
-| **AI Enhance** | NVIDIA, AMD or Intel graphics, or CPU only |
-| **AI Edit** | NVIDIA GPU with CUDA (tested: RTX 4070 Ti 12 GB).<br>About 16.3 GB free disk space for the models (downloaded once, then offline).<br>Enough RAM: about 17 GB peak in testing. |
+| **System** | Windows 10 (1809) or Windows 11, 64-bit, 1 GB free for the app. Engines need more space; the app shows how much before any download. |
+| **Restore, enlarge, clean, cut out** | **NVIDIA** GTX 16, RTX 20 or newer. **Without a suitable card**, the standard method works on every PC, and Real-ESRGAN Vulkan on cards with a Vulkan driver. |
+| **Edit by description** | NVIDIA GTX 16, RTX 20 or newer, and about 16.3 GB for the models, downloaded once. |
+| **HEIC photos** | The HEIF and HEVC extensions of the Microsoft Store. |
 
-AI Edit is not supported on GTX 10-series, AMD or Intel GPUs. Other hardware has not been tested yet; see the release notes.
+**What was tested:** real processing was tested on an **NVIDIA RTX 4070 Ti** only. GTX 900 and GTX 10 support is experimental and was not
+tried on a real card. AMD (Radeon RX 7000 and 9000) and Intel (Arc, Core Ultra) runtimes are offered, but were not tested on
+real cards; the app tests them on your PC before it uses them.
+
+### Privacy
+Everything is processed on your PC. There is no telemetry, no advertising and no account. The app goes online only to check for
+updates and for downloads you confirm. [Privacy policy](docs/legal/PRIVACY_POLICY_EN.md)
 
 ### Known limits
-- The window keeps the native Windows title bar, coloured to match, so Snap, resizing and accessibility work as before.
-- The interface uses the Windows fonts Segoe UI Variable / Segoe UI (Segoe UI on Windows 10).
-- AI Edit needs an NVIDIA GPU with CUDA; GTX 10-series, AMD and Intel GPUs are not supported for AI Edit.
-- The installers are not code-signed yet.
-
-### Releases
-Every version, its installers, checksums and notes are on the [Releases page](https://github.com/z3yim/ZLM-Photo-AI/releases).
-This repository hosts the official releases and the update channel used by the app.
+- Generative engines can invent details. The original details cannot be guaranteed.
+- Edit only photos that you have the right to edit. Requests for explicit content are refused.
 
 <a id="license"></a>
 
 ### ⚖️ License and credits
-- **ZLM Photo AI:** © 2026 ZLM Software. Free to use; the installers may be redistributed only unmodified and complete.
-  Full terms: `LICENSE.txt` in every release.
-- FLUX.2 [klein] 4B and the local safety model are licensed Apache-2.0.
-- Third-party notices and source information come with every release: `THIRD_PARTY_NOTICES.txt` and `SOURCE_DISTRIBUTION.txt`.
+- **ZLM Photo AI** is free. © 2026 ZLM Software. The installers may be redistributed only unmodified and complete.
+  Full terms: [LICENSE.txt](https://github.com/z3yim/ZLM-Photo-AI/releases/latest/download/LICENSE.txt).
+- **No AI model is inside the installers.** Each one is downloaded from its authors' source after you confirm.
+- FLUX.2 [klein] 4B, VOSR 2.0, SAM 2.1 and ViTMatte are licensed Apache-2.0, and BiRefNet MIT.
+- The authors of Real-ESRGAN, SwinIR, FBCNN, SCUNet and NAFNet state no licence for their **weights**. The app says so before the
+  download. Commercial use of these is not confirmed.
+- Notices and sources: [THIRD_PARTY_NOTICES.txt](https://github.com/z3yim/ZLM-Photo-AI/releases/latest/download/THIRD_PARTY_NOTICES.txt) and
+  [SOURCE_DISTRIBUTION.txt](https://github.com/z3yim/ZLM-Photo-AI/releases/latest/download/SOURCE_DISTRIBUTION.txt).
+
+This repository holds the official [releases](https://github.com/z3yim/ZLM-Photo-AI/releases) and the update channel of the app, not its source code.
 
 ---
 
@@ -113,74 +125,88 @@ This repository hosts the official releases and the update channel used by the a
 
 <div dir="rtl" lang="ar">
 
+![واجهة ZLM Photo AI 0.6.2 Horizon: تعديل صورة بالوصف مع ثلاث نتائج للاختيار](docs/screenshots/horizon-ai-edit-ar.webp)
+
 ### نظرة عامة
-يرمّم ZLM Photo AI الصور ويكبّرها ويعدّلها بنماذج ذكاء اصطناعي تعمل على جهازك. كل المعالجة محلية، ولا تُرفع أي صورة أو وصف.
-
-</div>
-
-> [!IMPORTANT]
-> **الإصدار 0.5.3 تحديث أمني يُنصح به لجميع المستخدمين.** أصبحت التحديثات لا تُثبَّت إلا إذا حملت توقيع ناشر ZLM Software. ولا تتغير الواجهة ولا الأدوات ولا المحركات ولا النماذج ولا الإعدادات.
-
-<div dir="rtl" lang="ar">
-
-![ZLM Photo AI بتصميم Aurora: التعديل بالذكاء الاصطناعي](docs/screenshots/aurora-edit-ar.png)
+يضع ZLM Photo AI 0.6.2 بتصميم **Horizon** الصورة في الوسط، وتحتها شريط واحد بستة أعمال: **ترميم، وتكبير، وتنقية، وإزالة الاهتزاز، وإزالة الخلفية، وتعديل بالوصف**. تعمل محركات الذكاء على جهازك، ولا تُرفع أي صورة أو وصف.
 
 ### المميزات
 
 | الميزة | ما تقدمه |
 |---|---|
-| **تحسين الصور** | ترميم الصور وتكبيرها بمحركات VOSR 2.0 وReal-ESRGAN وReal-ESRGAN Vulkan وSwinIR Large، أو بالمعالج فقط. مع الحدة وتقليل الضوضاء والألوان، وتحديد منطقة الشعر والتفاصيل. |
-| **التعديل بالذكاء الاصطناعي** | اكتب التعديل **بالعربية أو الإنجليزية** واحصل على **1 إلى 5 نتائج** من محرك **FLUX.2 [klein] 4B**، محليًا على كرت NVIDIA. طبّق النتيجة كخطوة جديدة وتراجع متى شئت، والأصل لا يتغير. |
-| **100 أمر جاهز** | عشر فئات: الخلفيات والإضاءة والملابس وتنظيف الصور والألوان والواقعية والوجه والشعر والأجواء السينمائية وأغلفة الأغاني ويوتيوب والتصوير الاحترافي. مع البحث والمفضلة والأحدث وأوامرك الخاصة. |
-| **تحكم دقيق** | تلوين منطقة التعديل أو منطقة محمية، والبذرة، وحتى 3 صور مرجعية. |
-| **مدير محركات الذكاء** | يكتشف كرتك، وينزّل المحركات ويختبرها ويصلحها. لا يُعلَّم أي محرك "جاهز" إلا بعد اختبار فعلي على جهازك. |
-| **التخزين والتنظيف** | يحذف فقط ملفات البرنامج المؤقتة. العناصر اليدوية مجمّعة مع "تحديد الكل" و"إلغاء تحديد الكل"، وتأكيد مستقل للعناصر عالية الأثر. |
-| **تصميم Aurora** (0.5.2) | ضوء شفق خلف ألواح زجاجية، بالوضعين الداكن والفاتح وباللغتين، في كل النوافذ. المؤثرات تُرسم على المعالج، وتتحرك 6 مرات في الثانية كحد أقصى، وتتوقف أثناء المهام وعند التصغير وعلى البطارية وعند إيقاف حركات Windows. |
-| **خصوصيتك محفوظة** | كل المعالجة على جهازك ولا قياس استخدام، والإنترنت فقط للتحقق من التحديثات وللتنزيلات التي توافق عليها. |
-| **تحديثات آمنة** | تحديثات موقّعة من داخل البرنامج يُتحقق منها ببصمة SHA-256، وتبقى الإعدادات والمحركات والنماذج، مع ميزة "استعادة الإصدار السابق". |
+| **الترميم والتكبير** | محركات VOSR 2.0 وReal-ESRGAN وReal-ESRGAN Vulkan وSwinIR Large، أو الطريقة القياسية دون ذكاء. بحجم 1× أو 2× أو 4× أو 8×، مع التحكم بالقوة والحدة والضوضاء والألوان. |
+| **التنقية وإزالة الاهتزاز** | محرك FBCNN لآثار ضغط JPEG، وSCUNet للضوضاء، وNAFNet لاهتزاز الحركة، مع بقاء مقاس الصورة. |
+| **التعديل بالوصف** | اكتب التعديل **بالعربية أو الإنجليزية** واحصل على **1 إلى 5 نتائج** من FLUX.2 [klein] 4B على كرت NVIDIA لديك. أزل عنصراً، أو عدّل جزءاً فقط، أو أضف حتى 3 صور مرجعية، أو ابدأ من 100 وصف جاهز. |
+| **إزالة الخلفية** | يزيل BiRefNet الخلفية، ويحافظ BiRefNet Matting مع ViTMatte على الشعر الدقيق والفرو والحواف الشفافة. |
+| **التحديد الذكي** | انقر على العنصر فيحدده SAM 2.1. ومعه الفرشاة والمستطيل ومنطقة لا تتغير. |
+| **الحماية** | حماية الوجه، وقفل الألوان، والتجربة على جزء صغير قبل الصورة كاملة. |
+| **تحليل الصورة** | يفحص الصورة على جهازك ويقترح محركاً ويذكر السبب، ولا يغيّر شيئاً بنفسه. |
+| **مجموعة صور** | مهمة واحدة لصور كثيرة، مع إيقاف مؤقت وإلغاء وإعادة للفاشلة وتقرير. |
+| **السجل** | تراجع وإعادة وعودة إلى أي مرحلة. لا تتغير الصورة الأصلية، ولا تُحذف نتيجة غير محفوظة دون سؤالك. |
+| **التصدير** | بصيغ PNG وJPG وWebP وTIFF وAVIF وBMP وHEIC. تبقى ملفات الألوان، ويُحذف موقع التصوير إلا إذا طلبت إبقاءه. |
+| **مدير المحركات** | كل محرك اختياري. ثبّته أو استورده أو اختبره أو أصلحه أو أزله، ويظهر حجمه وترخيصه قبل أي تنزيل. |
 
-| تحسين الصور | التخزين والتنظيف |
+### الصور
+
+| شاشة البداية | الترميم والتكبير |
 |---|---|
-| ![تحسين الصور](docs/screenshots/aurora-enhance-ar.png) | ![التخزين والتنظيف](docs/screenshots/aurora-cleanup-ar.png) |
+| ![شاشة البداية بستة أعمال](docs/screenshots/horizon-home-ar.webp) | ![صورة ضبابية قبل VOSR 2.0 وبعده](docs/screenshots/horizon-enhance-ar.webp) |
+| ستة أعمال، أو اسحب صورة إلى أي مكان | قبل وبعد، بخط واحد تسحبه |
+| **إزالة الخلفية مع الشعر الدقيق** | **التحديد الذكي** |
+| ![إزالة الخلفية حول شعر طويل مجعد](docs/screenshots/horizon-cutout-ar.webp) | ![تحديد قطة بنقرة واحدة](docs/screenshots/horizon-select-ar.webp) |
+| يحافظ BiRefNet Matting على الشعر الدقيق | نقرة واحدة تحدد القطة كاملة |
+| **المقارنة جنباً إلى جنب** | **مجموعة صور** |
+| ![الأصل والنتيجة متجاوران](docs/screenshots/horizon-compare-ar.webp) | ![ثماني صور جاهزة لمهمة واحدة](docs/screenshots/horizon-batch-ar.webp) |
+| الأصل والنتيجة متجاوران | مهمة واحدة للكل، أو إعدادات خاصة بصورة |
+| **مدير المحركات** | **التصدير** |
+| ![قائمة المحركات بالحجم والحالة](docs/screenshots/horizon-engines-ar.webp) | ![لوحة التصدير بالصيغة والمقاس وخيارات الخصوصية](docs/screenshots/horizon-export-ar.webp) |
+| حجم كل محرك وحالته | الصيغة والمقاس والجودة ومعلومات الصورة |
 
-<sub>نتيجة التعديل الظاهرة ناتج فعلي من FLUX.2 [klein] 4B من اختبارات الإصدار 0.5.1 على كرت الشاشة.</sub>
+<sub>اللقطات من الإصدار 0.6.2. الصور مولّدة للاختبار ولا يظهر فيها شخص حقيقي. كل نتيجة ظاهرة أنتجتها المحركات المذكورة على كرت NVIDIA RTX 4070 Ti. تختلف النتائج من صورة إلى أخرى.</sub>
 
 ### ⬇️ التثبيت للمستخدم الجديد
-1. نزّل الملف **ZLM_Photo_AI_Full_Setup.exe** من زر التنزيل أعلاه.
+1. نزّل الملف [**ZLM_Photo_AI_Full_Setup.exe**](https://github.com/z3yim/ZLM-Photo-AI/releases/latest/download/ZLM_Photo_AI_Full_Setup.exe).
 2. شغّله. يُثبَّت للمستخدم الحالي دون صلاحيات المسؤول.
-3. المثبتات غير موقّعة رقميًا حتى الآن، فقد يظهر تحذير SmartScreen. تحقق من البصمة في [قسم الأمان](#security) بدل تعطيل الحماية.
+3. عند أول تشغيل يتعرف التطبيق على كرت الشاشة ويعرض المحركات المناسبة له، وأنت تختار ما يُنزَّل.
 
 </div>
 
 > [!NOTE]
-> الملف `ZLM_Photo_AI_Setup.exe` مثبت تحديث يستخدمه البرنامج للتثبيتات الموجودة. المستخدم الجديد يحتاج المثبت الكامل.
+> لا يحمل المثبتان شهادة توقيع من Windows، فقد يظهر تحذير SmartScreen. تحقق من البصمة في [قسم الأمان](#security) بدل تعطيل الحماية.
 
 <div dir="rtl" lang="ar">
 
 ### 🔄 التحديث للمستخدم الحالي
-- من داخل البرنامج: **التحديثات ‹ تنزيل وتثبيت**. تبقى الإعدادات ومحركات الذكاء والنماذج، ولا حاجة لإعادة التثبيت.
-- ميزة **استعادة الإصدار السابق** في البرنامج تعيدك إلى المثبت الرسمي 0.5.1 أو 0.5.2.
+- من داخل التطبيق: **التحديثات ‹ تنزيل وتثبيت**. تبقى الإعدادات والمحركات والنماذج.
+- أو شغّل المثبت الكامل فوق النسخة الموجودة. وإذا لم يكتمل التحديث يعود الإصدار الذي كان لديك.
+- الملف [ZLM_Photo_AI_Setup.exe](https://github.com/z3yim/ZLM-Photo-AI/releases/latest/download/ZLM_Photo_AI_Setup.exe) هو مثبت التحديث الذي يستخدمه التطبيق، ويحتاج إلى نسخة مثبتة.
 
 ### 📋 المتطلبات
 
 | | |
 |---|---|
-| **النظام** | ويندوز 10 (1809) أو ويندوز 11 بنظام 64 بت، ومساحة 1 غيغابايت للبرنامج |
-| **تحسين الصور** | كرت NVIDIA أو AMD أو Intel، أو المعالج فقط |
-| **التعديل بالذكاء الاصطناعي** | كرت NVIDIA مع CUDA (المختبَر: RTX 4070 Ti بذاكرة 12 غيغابايت).<br>نحو 16.3 غيغابايت للنماذج، تُنزَّل مرة واحدة ثم يعمل دون إنترنت.<br>ذاكرة كافية: الذروة نحو 17 غيغابايت في الاختبار. |
+| **النظام** | ويندوز 10 (1809) أو ويندوز 11 بنظام 64 بت، ومساحة 1 غيغابايت للتطبيق. تحتاج المحركات مساحة إضافية يعرضها التطبيق قبل أي تنزيل. |
+| **الترميم والتكبير والتنقية وإزالة الخلفية** | كرت **NVIDIA** من GTX 16 أو RTX 20 أو أحدث. **ودون كرت مناسب** تعمل الطريقة القياسية على كل جهاز، ويعمل Real-ESRGAN Vulkan على الكروت التي تدعم Vulkan. |
+| **التعديل بالوصف** | كرت NVIDIA من GTX 16 أو RTX 20 أو أحدث، ونحو 16.3 غيغابايت للنماذج تُنزَّل مرة واحدة. |
+| **صور HEIC** | إضافتا HEIF وHEVC من متجر Microsoft. |
 
-التعديل بالذكاء الاصطناعي غير مدعوم على كروت GTX 10 وAMD وIntel.
+**ما اختُبر فعلاً:** اختُبرت المعالجة الفعلية على كرت **NVIDIA RTX 4070 Ti** فقط. دعم GTX 900 وGTX 10 تجريبي ولم يُجرَّب على كرت حقيقي. تتوفر بيئات لكروت AMD ‏(Radeon RX 7000 و9000) وIntel ‏(Arc وCore Ultra) ولم تُختبر على كروت حقيقية، ويختبرها التطبيق على جهازك قبل استخدامها.
+
+### الخصوصية
+كل المعالجة على جهازك، دون تتبع ولا إعلانات ولا حساب. لا يتصل التطبيق بالإنترنت إلا لفحص التحديثات وللتنزيلات التي توافق عليها. [سياسة الخصوصية](docs/legal/PRIVACY_POLICY_AR.md)
 
 ### قيود معروفة
-- يبقى شريط عنوان Windows الأصلي بألوان متناسقة، فيعمل Snap وتغيير الحجم وأدوات الوصول كما كانت.
-- الواجهة تستخدم خطوط Windows ‏(Segoe UI Variable / Segoe UI)، وعلى ويندوز 10 خط Segoe UI.
-- التعديل بالذكاء الاصطناعي يحتاج كرت NVIDIA مع CUDA.
-- المثبتات غير موقّعة رقميًا حتى الآن.
+- قد تضيف المحركات التوليدية تفاصيل غير حقيقية، ولا يمكن ضمان استعادة التفاصيل الأصلية.
+- عدّل فقط الصور التي يحق لك تعديلها. وتُرفض طلبات المحتوى الصريح.
 
 ### ⚖️ الترخيص والحقوق
-- **برنامج ZLM Photo AI:** جميع الحقوق محفوظة لـ ZLM Software ‏© 2026. الاستخدام مجاني، ولا يجوز إعادة توزيع المثبتات إلا كاملة ودون تعديل. النص الكامل في ملف `LICENSE.txt` المرفق بكل إصدار.
-- محرك FLUX.2 [klein] 4B ونموذج الأمان المحلي مرخّصان بـ Apache-2.0.
-- إشعارات الطرف الثالث ومعلومات المصدر مرفقة بكل إصدار: `THIRD_PARTY_NOTICES.txt` و`SOURCE_DISTRIBUTION.txt`.
+- تطبيق **ZLM Photo AI** مجاني، وحقوقه لـ ZLM Software ‏© 2026. لا يجوز إعادة توزيع المثبتات إلا كاملة ودون تعديل. النص الكامل في [LICENSE.txt](https://github.com/z3yim/ZLM-Photo-AI/releases/latest/download/LICENSE.txt).
+- **لا يحتوي المثبتان على أي نموذج ذكاء.** يُنزَّل كل نموذج من مصدر مؤلفيه بعد موافقتك.
+- نماذج FLUX.2 [klein] 4B وVOSR 2.0 وSAM 2.1 وViTMatte مرخّصة بـ Apache-2.0، ونموذج BiRefNet مرخّص بـ MIT.
+- لم يعلن مؤلفو Real-ESRGAN وSwinIR وFBCNN وSCUNet وNAFNet ترخيصاً **لأوزانهم**. يوضح التطبيق ذلك قبل التنزيل، والاستخدام التجاري لها غير مؤكد.
+- الإشعارات والمصادر في [THIRD_PARTY_NOTICES.txt](https://github.com/z3yim/ZLM-Photo-AI/releases/latest/download/THIRD_PARTY_NOTICES.txt) و[SOURCE_DISTRIBUTION.txt](https://github.com/z3yim/ZLM-Photo-AI/releases/latest/download/SOURCE_DISTRIBUTION.txt).
+
+يضم هذا المستودع [الإصدارات الرسمية](https://github.com/z3yim/ZLM-Photo-AI/releases) وقناة تحديث التطبيق، ولا يضم كوده المصدري.
 
 </div>
 
@@ -192,7 +218,9 @@ This repository hosts the official releases and the update channel used by the a
 
 - **Signed updates:** `ZLM_Photo_AI_Setup.exe` and `ZLM_Photo_AI_Full_Setup.exe` each have a `.zlmsig` publisher
   signature (ECDSA P-256, key `zlm-update-2026-01`). The app installs an update only if the signature and the SHA-256 match.
-- **Check a download yourself:** compare the result with `SHA256SUMS.txt` in the release.
+  This is ZLM Software's own update signature, not a Windows certificate.
+- **Check a download yourself:** compare the result with
+  [SHA256SUMS.txt](https://github.com/z3yim/ZLM-Photo-AI/releases/latest/download/SHA256SUMS.txt).
   ```powershell
   Get-FileHash .\ZLM_Photo_AI_Full_Setup.exe -Algorithm SHA256
   ```
@@ -200,7 +228,7 @@ This repository hosts the official releases and the update channel used by the a
 
 <div dir="rtl" lang="ar">
 
-- **تحديثات موقّعة:** لكل من المثبتين توقيع ناشر `.zlmsig`، ولا يثبّت البرنامج أي تحديث إلا إذا طابق التوقيع وبصمة SHA-256.
+- **تحديثات موقّعة:** لكل من المثبتين توقيع ناشر `.zlmsig`، ولا يثبّت التطبيق أي تحديث إلا إذا طابق التوقيع وبصمة SHA-256. هذا توقيع خاص بتحديثات ZLM Software، وليس شهادة من Windows.
 - **للتحقق بنفسك:** شغّل الأمر أعلاه في PowerShell، وطابق النتيجة مع ملف `SHA256SUMS.txt` في الإصدار.
 - **للإبلاغ عن ثغرة بشكل خاص:** راجع [سياسة الأمان](https://github.com/z3yim/.github/blob/main/SECURITY.md).
 
