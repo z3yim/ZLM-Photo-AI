@@ -14,13 +14,13 @@ Free. Your photos are processed on your own PC: no cloud, no subscription, no ac
 [![Windows](https://img.shields.io/badge/Windows-10_%7C_11_x64-0078D4?style=flat-square&logo=windows&logoColor=white)](#requirements)
 [![Updates](https://img.shields.io/badge/updates-signed_%2B_SHA--256-2EA44F?style=flat-square)](#security)
 
-[![Download for Windows](https://img.shields.io/badge/%E2%AC%87_Download_for_Windows-0.7.0-0E7C86?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/z3yim/ZLM-Photo-AI/releases/latest/download/ZLM_Photo_AI_Full_Setup.exe)
+[![Download for Windows](https://img.shields.io/badge/%E2%AC%87_Download_for_Windows-0.7.1-0E7C86?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/z3yim/ZLM-Photo-AI/releases/latest/download/ZLM_Photo_AI_Full_Setup.exe)
 
 [English](#english) · [العربية](#arabic) · [Security](#security)
 
 </div>
 
-![ZLM Photo AI 0.7.0: a damaged photo before and after the Smart button](docs/screenshots/horizon-smart-en.webp)
+![ZLM Photo AI 0.7.1: the start screen, with a noisy photo before and after the Smart job](docs/screenshots/lens-smart-en.webp)
 
 ---
 
@@ -29,9 +29,9 @@ Free. Your photos are processed on your own PC: no cloud, no subscription, no ac
 ## English
 
 ### Overview
-ZLM Photo AI 0.7.0 **Horizon, Smart Auto Edition** puts the photo in the middle and one bar of jobs below it. Press **Smart** and
-the app chooses the engines for your photo and your PC, or choose the job yourself: **Restore, Enlarge, Clean, Steady, Light,
-Cut out, Background** and **Edit**. The AI engines run on your own PC. Photos and descriptions are never uploaded.
+ZLM Photo AI 0.7.1 **LENS Edition** fills the window with your photo: the jobs are on one side of it, the values of the open job on the
+other. Press **Smart** and the app chooses the engines for your photo and your PC, or choose the job yourself: **Restore, Enlarge,
+Clean, Steady, Light, Cut out, Background** and **Edit**. The AI engines run on your own PC. Photos and descriptions are never uploaded.
 
 ### Features
 
@@ -48,31 +48,31 @@ Cut out, Background** and **Edit**. The AI engines run on your own PC. Photos an
 | **Smart selection** | Click an object and SAM 2.1 selects it. Also brush, rectangle, and an area that must not change. |
 | **Protection** | Faces, hair, clothes, colours and written text can be protected. Compare the engines on a small part before the whole photo. |
 | **Many photos** | Several photos in tabs, or one job for a whole set that can go on after an interruption, with pause, cancel, retry of the failed ones and a report. |
-| **History** | Undo, redo and return to any step. The original is never changed, and an unsaved result is never dropped without asking. |
+| **History** | Undo and Redo are always in view and name their step. A film shows a small picture of every step, and returns to any of them. The original is never changed, and an unsaved result is never dropped without asking. |
 | **Export** | PNG, JPG, WebP, TIFF, AVIF, BMP and HEIC. The colour profile is kept, and the place where the photo was taken is removed unless you ask to keep it. |
 | **Check my PC** | Runs every installed engine and says why something is slow or fails. The report holds no photos or names. |
 | **Engine manager** | Every engine is optional. Install, import, test, repair or remove it, and see its size and licence before any download. |
 
 ### Screenshots
 
-| Start screen | Background Studio |
+| Restore | Cut out |
 |---|---|
-| ![Start screen with ten jobs](docs/screenshots/horizon-home-en.webp) | ![A man in a café with a softly blurred background](docs/screenshots/horizon-studio-en.webp) |
-| Choose a job, or drop a photo anywhere | The background blurs, the person keeps every pixel |
-| **Edit by description** | **Create a picture** |
-| ![A photo with its background changed to a beach](docs/screenshots/horizon-ai-edit-en.webp) | ![A cat on a windowsill made from a description](docs/screenshots/horizon-create-en.webp) |
-| Three results to choose from | Made from one sentence |
-| **Cut out, with fine fur** | **Smart selection** |
-| ![A cat cut out with its fine fur](docs/screenshots/horizon-cutout-en.webp) | ![A cat selected with one click](docs/screenshots/horizon-select-en.webp) |
-| BiRefNet Matting keeps fine hair and fur | One click selects the whole cat |
-| **Many photos** | **Another background** |
-| ![Eight photos in one set](docs/screenshots/horizon-batch-en.webp) | ![The same man on a plain coloured background](docs/screenshots/horizon-studio-colour-en.webp) |
-| Each photo gets what it needs | A colour, a gradient, a picture or none |
+| ![A soft portrait before and after restoring](docs/screenshots/lens-restore-en.webp) | ![A portrait before and after its background was removed](docs/screenshots/lens-cut-en.webp) |
+| VOSR 2.0 brings detail back | Fine strands of hair are kept |
+| **Background Studio** | **Edit by description** |
+| ![A portrait before and after a lens blur behind the person](docs/screenshots/lens-back-en.webp) | ![A portrait whose dress and background were changed by a sentence](docs/screenshots/lens-edit-en.webp) |
+| Lens depth behind the person | Write what should change |
+| **Light** | **Create a picture** |
+| ![A dark portrait before and after balancing the light](docs/screenshots/lens-light-en.webp) | ![A picture made from the description beside it](docs/screenshots/lens-create-en.webp) |
+| Shadows, light and colour | Made from your words |
+| **Smart** | **Undo and Redo** |
+| ![A photo with the plan of the Smart job below it](docs/screenshots/lens-plan-en.webp) | ![A photo with Undo and Redo buttons that name their steps](docs/screenshots/lens-undo-en.webp) |
+| The plan and the time, before anything runs | Each button names its step |
 | **Engine manager** | **Export** |
-| ![List of engines with size and state](docs/screenshots/horizon-engines-en.webp) | ![Export panel with format, size and privacy options](docs/screenshots/horizon-export-en.webp) |
+| ![List of engines with size and state](docs/screenshots/lens-engines-en.webp) | ![Export panel with format, size and privacy options](docs/screenshots/lens-export-en.webp) |
 | Size and state of every engine | Format, size, quality, photo information |
 
-<sub>Taken from version 0.7.0. The photos were generated for testing and show no real person. Every result shown was made by the engines named above, on an NVIDIA RTX 4070 Ti. Results differ from photo to photo.</sub>
+<sub>Taken from version 0.7.1. Every person shown was generated; none is real. The before and after pictures of the start screen are results of the app's own engines on an NVIDIA RTX 4070 Ti. The last four screenshots show the interface with example content. Results differ from photo to photo.</sub>
 
 ### ⬇️ Install (new users)
 1. Download [**ZLM_Photo_AI_Full_Setup.exe**](https://github.com/z3yim/ZLM-Photo-AI/releases/latest/download/ZLM_Photo_AI_Full_Setup.exe).
@@ -135,10 +135,10 @@ This repository holds the official [releases](https://github.com/z3yim/ZLM-Photo
 
 <div dir="rtl" lang="ar">
 
-![واجهة ZLM Photo AI 0.7.0: صورة تالفة قبل الزر الذكي وبعده](docs/screenshots/horizon-smart-ar.webp)
+![شاشة البداية في ZLM Photo AI 0.7.1: صورة قبل الوضع الذكي وبعده](docs/screenshots/lens-smart-ar.webp)
 
 ### نظرة عامة
-يضع ZLM Photo AI 0.7.0 بتصميم **Horizon ونسخة الوضع الذكي** الصورة في الوسط، وتحتها شريط واحد للأعمال. اضغط **ذكي** فيختار التطبيق المحركات المناسبة لصورتك وجهازك، أو اختر العمل بنفسك: **ترميم، وتكبير، وتنقية، وإزالة الاهتزاز، وإضاءة، وإزالة الخلفية، وخلفية، وتعديل بالوصف**. تعمل محركات الذكاء على جهازك، ولا تُرفع أي صورة أو وصف.
+يملأ ZLM Photo AI 0.7.1 ‏**LENS** النافذة بصورتك: المهام في جهة منها، وقيم المهمة المفتوحة في الجهة الأخرى. اضغط **ذكي** فيختار التطبيق المحركات المناسبة لصورتك وجهازك، أو اختر العمل بنفسك: **ترميم، وتكبير، وتنقية، وإزالة الاهتزاز، وإضاءة، وإزالة الخلفية، والخلفية، وتعديل بالوصف**. تعمل محركات الذكاء على جهازك، ولا تُرفع أي صورة أو وصف.
 
 ### المميزات
 
@@ -155,31 +155,31 @@ This repository holds the official [releases](https://github.com/z3yim/ZLM-Photo
 | **التحديد الذكي** | انقر على العنصر فيحدده SAM 2.1. ومعه الفرشاة والمستطيل ومنطقة لا تتغير. |
 | **الحماية** | حماية الوجوه والشعر والملابس والألوان والنصوص المكتوبة. وقارن المحركات على جزء صغير قبل الصورة كاملة. |
 | **مجموعة صور** | عدة صور في تبويبات، أو مهمة واحدة لصور كثيرة تتابع عملها بعد الانقطاع، مع إيقاف مؤقت وإلغاء وإعادة للفاشلة وتقرير. |
-| **السجل** | تراجع وإعادة وعودة إلى أي مرحلة. لا تتغير الصورة الأصلية، ولا تُحذف نتيجة غير محفوظة دون سؤالك. |
+| **السجل** | التراجع والإعادة ظاهران دائماً باسم الخطوة، وشريط يعرض صورة صغيرة لكل خطوة ويعيدك إلى أي منها. لا تتغير الصورة الأصلية، ولا تُحذف نتيجة غير محفوظة دون سؤالك. |
 | **التصدير** | بصيغ PNG وJPG وWebP وTIFF وAVIF وBMP وHEIC. تبقى ملفات الألوان، ويُحذف موقع التصوير إلا إذا طلبت إبقاءه. |
 | **تشخيص جهازي** | يشغّل كل محرك مثبت ويوضح سبب البطء أو الفشل. ولا يحتوي تقريره على صور أو أسماء. |
 | **مدير المحركات** | كل محرك اختياري. ثبّته أو استورده أو اختبره أو أصلحه أو أزله، ويظهر حجمه وترخيصه قبل أي تنزيل. |
 
 ### الصور
 
-| شاشة البداية | استوديو الخلفيات |
+| الترميم | إزالة الخلفية |
 |---|---|
-| ![شاشة البداية بعشرة أعمال](docs/screenshots/horizon-home-ar.webp) | ![رجل في مقهى بخلفية ضبابية ناعمة](docs/screenshots/horizon-studio-ar.webp) |
-| اختر عملاً، أو اسحب صورة إلى أي مكان | تصبح الخلفية ضبابية، ويبقى الشخص بكل بكسلاته |
-| **التعديل بالوصف** | **إنشاء صورة** |
-| ![صورة تغيّرت خلفيتها إلى شاطئ](docs/screenshots/horizon-ai-edit-ar.webp) | ![قطة على حافة نافذة أُنشئت من وصف](docs/screenshots/horizon-create-ar.webp) |
-| ثلاث نتائج للاختيار | من جملة واحدة |
-| **إزالة الخلفية مع الفرو الدقيق** | **التحديد الذكي** |
-| ![قطة أزيلت خلفيتها مع بقاء فروها الدقيق](docs/screenshots/horizon-cutout-ar.webp) | ![تحديد قطة بنقرة واحدة](docs/screenshots/horizon-select-ar.webp) |
-| يحافظ BiRefNet Matting على الشعر والفرو | نقرة واحدة تحدد القطة كاملة |
-| **مجموعة صور** | **خلفية أخرى** |
-| ![ثماني صور في مجموعة واحدة](docs/screenshots/horizon-batch-ar.webp) | ![الرجل نفسه على خلفية بلون واحد](docs/screenshots/horizon-studio-colour-ar.webp) |
-| كل صورة تحصل على ما تحتاجه | لون أو تدرج أو صورة أو دون خلفية |
+| ![صورة وجه قبل الترميم وبعده](docs/screenshots/lens-restore-ar.webp) | ![صورة قبل إزالة خلفيتها وبعدها](docs/screenshots/lens-cut-ar.webp) |
+| يعيد VOSR 2.0 التفاصيل | تبقى خصلات الشعر الدقيقة |
+| **استوديو الخلفيات** | **التعديل بالوصف** |
+| ![صورة قبل ضبابية العدسة خلف الشخص وبعدها](docs/screenshots/lens-back-ar.webp) | ![صورة تغيّر ثوبها وخلفيتها بجملة](docs/screenshots/lens-edit-ar.webp) |
+| عمق عدسة خلف الشخص | اكتب ما تريد تغييره |
+| **الإضاءة** | **إنشاء صورة** |
+| ![صورة معتمة قبل ضبط الإضاءة وبعده](docs/screenshots/lens-light-ar.webp) | ![صورة أُنشئت من الوصف الظاهر بجانبها](docs/screenshots/lens-create-ar.webp) |
+| الظلال والإضاءة والألوان | من كلماتك |
+| **الوضع الذكي** | **التراجع والإعادة** |
+| ![صورة وتحتها خطة الوضع الذكي](docs/screenshots/lens-plan-ar.webp) | ![صورة مع زري التراجع والإعادة وعليهما اسم الخطوة](docs/screenshots/lens-undo-ar.webp) |
+| الخطة والوقت قبل بدء أي عمل | يذكر كل زر اسم خطوته |
 | **مدير المحركات** | **التصدير** |
-| ![قائمة المحركات بالحجم والحالة](docs/screenshots/horizon-engines-ar.webp) | ![لوحة التصدير بالصيغة والمقاس وخيارات الخصوصية](docs/screenshots/horizon-export-ar.webp) |
+| ![قائمة المحركات بالحجم والحالة](docs/screenshots/lens-engines-ar.webp) | ![لوحة التصدير بالصيغة والمقاس وخيارات الخصوصية](docs/screenshots/lens-export-ar.webp) |
 | حجم كل محرك وحالته | الصيغة والمقاس والجودة ومعلومات الصورة |
 
-<sub>اللقطات من الإصدار 0.7.0. الصور مولّدة للاختبار ولا يظهر فيها شخص حقيقي. كل نتيجة ظاهرة أنتجتها المحركات المذكورة على كرت NVIDIA RTX 4070 Ti. تختلف النتائج من صورة إلى أخرى.</sub>
+<sub>اللقطات من الإصدار 0.7.1. كل شخص ظاهر فيها مولّد وليس حقيقياً. صور قبل وبعد في شاشة البداية نتائج محركات التطبيق نفسها على كرت NVIDIA RTX 4070 Ti. اللقطات الأربع الأخيرة تعرض الواجهة بمحتوى للتوضيح. تختلف النتائج من صورة إلى أخرى.</sub>
 
 ### ⬇️ التثبيت للمستخدم الجديد
 1. نزّل الملف [**ZLM_Photo_AI_Full_Setup.exe**](https://github.com/z3yim/ZLM-Photo-AI/releases/latest/download/ZLM_Photo_AI_Full_Setup.exe).
